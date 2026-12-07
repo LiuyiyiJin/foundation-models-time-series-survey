@@ -1,3 +1,3 @@
 # Presentation Video
 
-The 10–15 minute presentation video link or file will be added here.
+YouTube video: https://youtu.be/uFKtJf2ub5w
