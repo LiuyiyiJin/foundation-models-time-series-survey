@@ -32,7 +32,7 @@ The original article explains the main ideas in accessible language, including m
 ## Presentation
 
 - SlideShare presentation: To be added
-- 10–15 minute video: To be added
+- 10–15 minute video: [YouTube video](https://youtu.be/uFKtJf2ub5w)
 
 ## Repository Structure
 
